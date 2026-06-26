@@ -50,6 +50,9 @@ targets:
     type: bundle.unit-test
     platform: macOS
     sources: [BatTests/]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
     dependencies:
       - target: bat
 
@@ -57,5 +60,8 @@ targets:
     type: bundle.unit-test
     platform: macOS
     sources: [BatIntegrationTests/]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
     dependencies:
       - target: bat
