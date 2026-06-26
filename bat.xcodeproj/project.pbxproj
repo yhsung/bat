@@ -21,7 +21,6 @@
 		92290F721C5B0EF18B1B7913 /* HelperClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ECD5131BB0C3653FE209C39 /* HelperClient.swift */; };
 		97595351D722CFBFFB4A3D9D /* SMCHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3471DC9544A2105A51DFB94 /* SMCHelper.swift */; };
 		99F239DDE309D1EE9AEEC289 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 191758A78F4E28F9BC3B5A7C /* ServiceManagement.framework */; };
-		99FA93AF7A3421E1F595D479 /* com.bat.helper.plist in Resources */ = {isa = PBXBuildFile; fileRef = E4E0F3EF2A2DABE0409C74E8 /* com.bat.helper.plist */; };
 		C1E902EC9C644FB39B4538DB /* BatHelperProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2890C05C9F5395F8D95017B /* BatHelperProtocol.swift */; };
 		CFBA9AAFD24C5F6C0ABFC023 /* XPCRoundTripTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C0538E795A257AC69BE609E /* XPCRoundTripTests.swift */; };
 		DA305B2542FCCDF96A75A38D /* AppSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41F96580850AE41886B6AAB8 /* AppSettingsTests.swift */; };
@@ -74,7 +73,6 @@
 		D2C847AA39B56089CD9A707A /* BatteryMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryMonitor.swift; sourceTree = "<group>"; };
 		D8BE1EA1974B8620A34C64FA /* BatteryMenuBarLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryMenuBarLabel.swift; sourceTree = "<group>"; };
 		DD7C1CC3A0853C95B71F5EA1 /* BatHelper */ = {isa = PBXFileReference; includeInIndex = 0; path = BatHelper; sourceTree = BUILT_PRODUCTS_DIR; };
-		E4E0F3EF2A2DABE0409C74E8 /* com.bat.helper.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = com.bat.helper.plist; sourceTree = "<group>"; };
 		E732BFB11864AAA557F30D1F /* BatHelper-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "BatHelper-Bridging-Header.h"; sourceTree = "<group>"; };
 		ED4F141C769BABE669D367B2 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -134,7 +132,6 @@
 			isa = PBXGroup;
 			children = (
 				E732BFB11864AAA557F30D1F /* BatHelper-Bridging-Header.h */,
-				E4E0F3EF2A2DABE0409C74E8 /* com.bat.helper.plist */,
 				15C25C7A939741469D8F62D8 /* Info.plist */,
 				2826AAF3DA6FD92390C76D3D /* main.swift */,
 				54CBC2B8D45B2EAC904878CA /* smc.c */,
@@ -256,7 +253,6 @@
 			buildConfigurationList = 888189E80AB3A63ED7A54F72 /* Build configuration list for PBXNativeTarget "BatHelper" */;
 			buildPhases = (
 				1D459C38127BDFC71B80BD0C /* Sources */,
-				7127967484BEF0BEBFF8C5D8 /* Resources */,
 				F0229D1BA00206B861DB8EA1 /* Frameworks */,
 			);
 			buildRules = (
@@ -339,17 +335,6 @@
 		};
 /* End PBXProject section */
 
-/* Begin PBXResourcesBuildPhase section */
-		7127967484BEF0BEBFF8C5D8 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				99FA93AF7A3421E1F595D479 /* com.bat.helper.plist in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXResourcesBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		1D459C38127BDFC71B80BD0C /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -417,6 +402,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				COMBINE_HIDPI_IMAGES = YES;
+				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/BatHelper";
 				INFOPLIST_FILE = BatHelper/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -563,6 +549,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				COMBINE_HIDPI_IMAGES = YES;
+				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/BatHelper";
 				INFOPLIST_FILE = BatHelper/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
