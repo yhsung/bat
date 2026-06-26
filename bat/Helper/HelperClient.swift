@@ -28,8 +28,10 @@ final class HelperClient: ObservableObject {
         }
         c.resume()
         connection = c
-        isConnected = true
-        clearError()
+        DispatchQueue.main.async {
+            self.isConnected = true
+            self.clearError()
+        }
     }
 
     func installHelper() {
