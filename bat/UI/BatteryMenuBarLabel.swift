@@ -1,0 +1,2 @@
+// BatteryMenuBarLabel.swift
+import SwiftUI

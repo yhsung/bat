@@ -1,0 +1,2 @@
+// HelperError.swift
+import Foundation

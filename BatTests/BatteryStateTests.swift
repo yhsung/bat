@@ -1,0 +1,2 @@
+// BatteryStateTests.swift
+import XCTest

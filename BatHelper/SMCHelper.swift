@@ -1,0 +1,2 @@
+// SMCHelper.swift
+import Foundation

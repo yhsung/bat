@@ -1,0 +1,720 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		019FCD2E25E7F65B5C2DF907 /* HelperErrorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B78EBA118BC0434F5EA8C774 /* HelperErrorTests.swift */; };
+		120C88BF04AED59F17EADDAF /* smc.c in Sources */ = {isa = PBXBuildFile; fileRef = 54CBC2B8D45B2EAC904878CA /* smc.c */; };
+		19912320101E8363F253CAB3 /* BatteryState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70C9B36417F6D73D9DDC0DB9 /* BatteryState.swift */; };
+		3068195C05682C3E030CB104 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED4F141C769BABE669D367B2 /* MenuView.swift */; };
+		3684822F0E3C5F9B4818E51C /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 03D65303F934B00F3699DAA8 /* IOKit.framework */; };
+		469E8139E2A904D429E37084 /* BatteryMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2C847AA39B56089CD9A707A /* BatteryMonitor.swift */; };
+		64F7DBBCB17A3C14D7983A7E /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F627A16F09F40E300B0CC52 /* AppSettings.swift */; };
+		6AD4EFE6118EA019B6DDA63E /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2826AAF3DA6FD92390C76D3D /* main.swift */; };
+		7B1918CDB347BD2BDDF987E1 /* BatteryStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2A6C164D2342F8ABABCD272 /* BatteryStateTests.swift */; };
+		82C962AC1521E129948A4DE7 /* HelperError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182E54CEB6DF85FA5A8EE4A1 /* HelperError.swift */; };
+		90A4A7DC30DD368F4C056BBE /* batApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 775E835B43C1EC3F6774A886 /* batApp.swift */; };
+		92290F721C5B0EF18B1B7913 /* HelperClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ECD5131BB0C3653FE209C39 /* HelperClient.swift */; };
+		97595351D722CFBFFB4A3D9D /* SMCHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3471DC9544A2105A51DFB94 /* SMCHelper.swift */; };
+		99F239DDE309D1EE9AEEC289 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 191758A78F4E28F9BC3B5A7C /* ServiceManagement.framework */; };
+		99FA93AF7A3421E1F595D479 /* com.bat.helper.plist in Resources */ = {isa = PBXBuildFile; fileRef = E4E0F3EF2A2DABE0409C74E8 /* com.bat.helper.plist */; };
+		C1E902EC9C644FB39B4538DB /* BatHelperProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2890C05C9F5395F8D95017B /* BatHelperProtocol.swift */; };
+		CFBA9AAFD24C5F6C0ABFC023 /* XPCRoundTripTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C0538E795A257AC69BE609E /* XPCRoundTripTests.swift */; };
+		DA305B2542FCCDF96A75A38D /* AppSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41F96580850AE41886B6AAB8 /* AppSettingsTests.swift */; };
+		DB843C66AB3263ECBA68560B /* BatteryMenuBarLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8BE1EA1974B8620A34C64FA /* BatteryMenuBarLabel.swift */; };
+		E4F4FB6A97906EEB1039D1EC /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 03D65303F934B00F3699DAA8 /* IOKit.framework */; };
+		EAD2B4797C20351DF68B9587 /* HelperError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182E54CEB6DF85FA5A8EE4A1 /* HelperError.swift */; };
+		F20F8068BD610C12B448C7C7 /* BatHelperProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2890C05C9F5395F8D95017B /* BatHelperProtocol.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2809657BBB1F80148F9006CB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0D9F0E42305CF2DEB34D46BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 258E6436BE35394B69F4922F;
+			remoteInfo = bat;
+		};
+		5EE46AE8DD861ECF320953E6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0D9F0E42305CF2DEB34D46BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 258E6436BE35394B69F4922F;
+			remoteInfo = bat;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0224F5CF94F15E0C2990C6E9 /* bat.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = bat.entitlements; sourceTree = "<group>"; };
+		03D65303F934B00F3699DAA8 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		0C0538E795A257AC69BE609E /* XPCRoundTripTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XPCRoundTripTests.swift; sourceTree = "<group>"; };
+		15C25C7A939741469D8F62D8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		182E54CEB6DF85FA5A8EE4A1 /* HelperError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperError.swift; sourceTree = "<group>"; };
+		191758A78F4E28F9BC3B5A7C /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		192188CC920CEAD151A08832 /* BatIntegrationTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BatIntegrationTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2826AAF3DA6FD92390C76D3D /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		3ECD5131BB0C3653FE209C39 /* HelperClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperClient.swift; sourceTree = "<group>"; };
+		3F627A16F09F40E300B0CC52 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		41F96580850AE41886B6AAB8 /* AppSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsTests.swift; sourceTree = "<group>"; };
+		54CBC2B8D45B2EAC904878CA /* smc.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = smc.c; sourceTree = "<group>"; };
+		684C9BE945CE6772FB051678 /* smc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = smc.h; sourceTree = "<group>"; };
+		70C9B36417F6D73D9DDC0DB9 /* BatteryState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryState.swift; sourceTree = "<group>"; };
+		775E835B43C1EC3F6774A886 /* batApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = batApp.swift; sourceTree = "<group>"; };
+		7F7588920313C7E106BB35A6 /* bat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = bat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2890C05C9F5395F8D95017B /* BatHelperProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatHelperProtocol.swift; sourceTree = "<group>"; };
+		B2A6C164D2342F8ABABCD272 /* BatteryStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryStateTests.swift; sourceTree = "<group>"; };
+		B78EBA118BC0434F5EA8C774 /* HelperErrorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperErrorTests.swift; sourceTree = "<group>"; };
+		C3471DC9544A2105A51DFB94 /* SMCHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SMCHelper.swift; sourceTree = "<group>"; };
+		CC20E9F6C4E9699D5AA4586D /* BatTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BatTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D28A44B68E9E42D291ABE17C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D2C847AA39B56089CD9A707A /* BatteryMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryMonitor.swift; sourceTree = "<group>"; };
+		D8BE1EA1974B8620A34C64FA /* BatteryMenuBarLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryMenuBarLabel.swift; sourceTree = "<group>"; };
+		DD7C1CC3A0853C95B71F5EA1 /* BatHelper */ = {isa = PBXFileReference; includeInIndex = 0; path = BatHelper; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4E0F3EF2A2DABE0409C74E8 /* com.bat.helper.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = com.bat.helper.plist; sourceTree = "<group>"; };
+		E732BFB11864AAA557F30D1F /* BatHelper-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "BatHelper-Bridging-Header.h"; sourceTree = "<group>"; };
+		ED4F141C769BABE669D367B2 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CA2613E6D0E5F921C060C22D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4F4FB6A97906EEB1039D1EC /* IOKit.framework in Frameworks */,
+				99F239DDE309D1EE9AEEC289 /* ServiceManagement.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0229D1BA00206B861DB8EA1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3684822F0E3C5F9B4818E51C /* IOKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1898276A816BF12DEC6E8586 = {
+			isa = PBXGroup;
+			children = (
+				6B781F2267637C8D997443A1 /* bat */,
+				3CCECBB606A679DEC25F7F69 /* BatHelper */,
+				B3160D524F65F8FB90109BD5 /* BatIntegrationTests */,
+				280302EFAB9CF55A0EBF71A8 /* BatShared */,
+				F560FBEE03CF48CBCED40FD2 /* BatTests */,
+				868AD03A41F7861282D4382F /* Frameworks */,
+				9ABF79949ED3AED2BA3FFADF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		280302EFAB9CF55A0EBF71A8 /* BatShared */ = {
+			isa = PBXGroup;
+			children = (
+				A2890C05C9F5395F8D95017B /* BatHelperProtocol.swift */,
+				182E54CEB6DF85FA5A8EE4A1 /* HelperError.swift */,
+			);
+			path = BatShared;
+			sourceTree = "<group>";
+		};
+		3248DD82F3B29E58F51AD2DF /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				3ECD5131BB0C3653FE209C39 /* HelperClient.swift */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+		3CCECBB606A679DEC25F7F69 /* BatHelper */ = {
+			isa = PBXGroup;
+			children = (
+				E732BFB11864AAA557F30D1F /* BatHelper-Bridging-Header.h */,
+				E4E0F3EF2A2DABE0409C74E8 /* com.bat.helper.plist */,
+				15C25C7A939741469D8F62D8 /* Info.plist */,
+				2826AAF3DA6FD92390C76D3D /* main.swift */,
+				54CBC2B8D45B2EAC904878CA /* smc.c */,
+				684C9BE945CE6772FB051678 /* smc.h */,
+				C3471DC9544A2105A51DFB94 /* SMCHelper.swift */,
+			);
+			path = BatHelper;
+			sourceTree = "<group>";
+		};
+		472BB9880A843B706303267D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0224F5CF94F15E0C2990C6E9 /* bat.entitlements */,
+				D28A44B68E9E42D291ABE17C /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6B781F2267637C8D997443A1 /* bat */ = {
+			isa = PBXGroup;
+			children = (
+				A622FE21DFBCE56B8F9C8216 /* App */,
+				C0C8E0DB5440D64F1468DEE6 /* Battery */,
+				3248DD82F3B29E58F51AD2DF /* Helper */,
+				472BB9880A843B706303267D /* Resources */,
+				AE2BB456389DFA266BD3C5ED /* UI */,
+			);
+			path = bat;
+			sourceTree = "<group>";
+		};
+		868AD03A41F7861282D4382F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				03D65303F934B00F3699DAA8 /* IOKit.framework */,
+				191758A78F4E28F9BC3B5A7C /* ServiceManagement.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		9ABF79949ED3AED2BA3FFADF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7F7588920313C7E106BB35A6 /* bat.app */,
+				DD7C1CC3A0853C95B71F5EA1 /* BatHelper */,
+				192188CC920CEAD151A08832 /* BatIntegrationTests.xctest */,
+				CC20E9F6C4E9699D5AA4586D /* BatTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A622FE21DFBCE56B8F9C8216 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3F627A16F09F40E300B0CC52 /* AppSettings.swift */,
+				775E835B43C1EC3F6774A886 /* batApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AE2BB456389DFA266BD3C5ED /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				D8BE1EA1974B8620A34C64FA /* BatteryMenuBarLabel.swift */,
+				ED4F141C769BABE669D367B2 /* MenuView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		B3160D524F65F8FB90109BD5 /* BatIntegrationTests */ = {
+			isa = PBXGroup;
+			children = (
+				0C0538E795A257AC69BE609E /* XPCRoundTripTests.swift */,
+			);
+			path = BatIntegrationTests;
+			sourceTree = "<group>";
+		};
+		C0C8E0DB5440D64F1468DEE6 /* Battery */ = {
+			isa = PBXGroup;
+			children = (
+				D2C847AA39B56089CD9A707A /* BatteryMonitor.swift */,
+				70C9B36417F6D73D9DDC0DB9 /* BatteryState.swift */,
+			);
+			path = Battery;
+			sourceTree = "<group>";
+		};
+		F560FBEE03CF48CBCED40FD2 /* BatTests */ = {
+			isa = PBXGroup;
+			children = (
+				41F96580850AE41886B6AAB8 /* AppSettingsTests.swift */,
+				B2A6C164D2342F8ABABCD272 /* BatteryStateTests.swift */,
+				B78EBA118BC0434F5EA8C774 /* HelperErrorTests.swift */,
+			);
+			path = BatTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		258E6436BE35394B69F4922F /* bat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4B4CD5A54A8CBB3D5B287124 /* Build configuration list for PBXNativeTarget "bat" */;
+			buildPhases = (
+				4A49921D31D322B09D09E08A /* Sources */,
+				CA2613E6D0E5F921C060C22D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = bat;
+			packageProductDependencies = (
+			);
+			productName = bat;
+			productReference = 7F7588920313C7E106BB35A6 /* bat.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5A722F3632C01D4E23C5C719 /* BatHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 888189E80AB3A63ED7A54F72 /* Build configuration list for PBXNativeTarget "BatHelper" */;
+			buildPhases = (
+				1D459C38127BDFC71B80BD0C /* Sources */,
+				7127967484BEF0BEBFF8C5D8 /* Resources */,
+				F0229D1BA00206B861DB8EA1 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BatHelper;
+			packageProductDependencies = (
+			);
+			productName = BatHelper;
+			productReference = DD7C1CC3A0853C95B71F5EA1 /* BatHelper */;
+			productType = "com.apple.product-type.tool";
+		};
+		5D95AF10AC3402AB8F1C0923 /* BatTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 35D10D306C0C4F9BE1AF7730 /* Build configuration list for PBXNativeTarget "BatTests" */;
+			buildPhases = (
+				48256DC8B0587EC9C1D99A91 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E49354068C87F6D2F3DCFD66 /* PBXTargetDependency */,
+			);
+			name = BatTests;
+			packageProductDependencies = (
+			);
+			productName = BatTests;
+			productReference = CC20E9F6C4E9699D5AA4586D /* BatTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E8D25AB76C8B63B730F3E8D8 /* BatIntegrationTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 48C248DC5A0674258B575B9B /* Build configuration list for PBXNativeTarget "BatIntegrationTests" */;
+			buildPhases = (
+				45D816CD7C0C508A53265649 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				54940D105E44A1A45A2A2311 /* PBXTargetDependency */,
+			);
+			name = BatIntegrationTests;
+			packageProductDependencies = (
+			);
+			productName = BatIntegrationTests;
+			productReference = 192188CC920CEAD151A08832 /* BatIntegrationTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0D9F0E42305CF2DEB34D46BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 956F8F696953C0C61853BFED /* Build configuration list for PBXProject "bat" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1898276A816BF12DEC6E8586;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9ABF79949ED3AED2BA3FFADF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5A722F3632C01D4E23C5C719 /* BatHelper */,
+				E8D25AB76C8B63B730F3E8D8 /* BatIntegrationTests */,
+				5D95AF10AC3402AB8F1C0923 /* BatTests */,
+				258E6436BE35394B69F4922F /* bat */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7127967484BEF0BEBFF8C5D8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99FA93AF7A3421E1F595D479 /* com.bat.helper.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D459C38127BDFC71B80BD0C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F20F8068BD610C12B448C7C7 /* BatHelperProtocol.swift in Sources */,
+				82C962AC1521E129948A4DE7 /* HelperError.swift in Sources */,
+				97595351D722CFBFFB4A3D9D /* SMCHelper.swift in Sources */,
+				6AD4EFE6118EA019B6DDA63E /* main.swift in Sources */,
+				120C88BF04AED59F17EADDAF /* smc.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45D816CD7C0C508A53265649 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFBA9AAFD24C5F6C0ABFC023 /* XPCRoundTripTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		48256DC8B0587EC9C1D99A91 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA305B2542FCCDF96A75A38D /* AppSettingsTests.swift in Sources */,
+				7B1918CDB347BD2BDDF987E1 /* BatteryStateTests.swift in Sources */,
+				019FCD2E25E7F65B5C2DF907 /* HelperErrorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A49921D31D322B09D09E08A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64F7DBBCB17A3C14D7983A7E /* AppSettings.swift in Sources */,
+				C1E902EC9C644FB39B4538DB /* BatHelperProtocol.swift in Sources */,
+				DB843C66AB3263ECBA68560B /* BatteryMenuBarLabel.swift in Sources */,
+				469E8139E2A904D429E37084 /* BatteryMonitor.swift in Sources */,
+				19912320101E8363F253CAB3 /* BatteryState.swift in Sources */,
+				92290F721C5B0EF18B1B7913 /* HelperClient.swift in Sources */,
+				EAD2B4797C20351DF68B9587 /* HelperError.swift in Sources */,
+				3068195C05682C3E030CB104 /* MenuView.swift in Sources */,
+				90A4A7DC30DD368F4C056BBE /* batApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		54940D105E44A1A45A2A2311 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 258E6436BE35394B69F4922F /* bat */;
+			targetProxy = 5EE46AE8DD861ECF320953E6 /* PBXContainerItemProxy */;
+		};
+		E49354068C87F6D2F3DCFD66 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 258E6436BE35394B69F4922F /* bat */;
+			targetProxy = 2809657BBB1F80148F9006CB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		21908E4948720004F2B328F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = BatHelper/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = "-sectcreate __TEXT __launchd_data $(PROJECT_DIR)/BatHelper/com.bat.helper.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.bat.helper;
+				PRODUCT_NAME = com.bat.helper;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "BatHelper/BatHelper-Bridging-Header.h";
+			};
+			name = Release;
+		};
+		3034C4933430921F16BEA84E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bat.BatTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/bat.app/Contents/MacOS/bat";
+			};
+			name = Release;
+		};
+		483570D7592BB907BB216F83 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bat.BatTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/bat.app/Contents/MacOS/bat";
+			};
+			name = Debug;
+		};
+		55CC941EFB93394193D2EDAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = bat/Resources/bat.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = bat/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bat.app;
+				PRODUCT_NAME = bat;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		63C69B58BF2553A20B208233 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		B55FB42655097DF5607F0C1A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bat.BatIntegrationTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/bat.app/Contents/MacOS/bat";
+			};
+			name = Debug;
+		};
+		BF53F880C28E66FD7D8F8427 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = BatHelper/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = "-sectcreate __TEXT __launchd_data $(PROJECT_DIR)/BatHelper/com.bat.helper.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.bat.helper;
+				PRODUCT_NAME = com.bat.helper;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "BatHelper/BatHelper-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		D1294251FA50A0D45D46E94D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = bat/Resources/bat.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = bat/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bat.app;
+				PRODUCT_NAME = bat;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		D2EDF1D51D5BDC6CEDAA70B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bat.BatIntegrationTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/bat.app/Contents/MacOS/bat";
+			};
+			name = Release;
+		};
+		F82A5243B6E2E6924EFC90B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		35D10D306C0C4F9BE1AF7730 /* Build configuration list for PBXNativeTarget "BatTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				483570D7592BB907BB216F83 /* Debug */,
+				3034C4933430921F16BEA84E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		48C248DC5A0674258B575B9B /* Build configuration list for PBXNativeTarget "BatIntegrationTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B55FB42655097DF5607F0C1A /* Debug */,
+				D2EDF1D51D5BDC6CEDAA70B5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4B4CD5A54A8CBB3D5B287124 /* Build configuration list for PBXNativeTarget "bat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1294251FA50A0D45D46E94D /* Debug */,
+				55CC941EFB93394193D2EDAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		888189E80AB3A63ED7A54F72 /* Build configuration list for PBXNativeTarget "BatHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF53F880C28E66FD7D8F8427 /* Debug */,
+				21908E4948720004F2B328F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		956F8F696953C0C61853BFED /* Build configuration list for PBXProject "bat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				63C69B58BF2553A20B208233 /* Debug */,
+				F82A5243B6E2E6924EFC90B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0D9F0E42305CF2DEB34D46BB /* Project object */;
+}

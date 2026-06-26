@@ -1,0 +1,2 @@
+// BatteryMonitor.swift
+import Foundation

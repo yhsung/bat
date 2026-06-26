@@ -1,0 +1,2 @@
+// AppSettings.swift
+import Foundation

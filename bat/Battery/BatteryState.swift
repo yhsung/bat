@@ -1,0 +1,2 @@
+// BatteryState.swift
+import Foundation

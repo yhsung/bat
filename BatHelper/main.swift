@@ -1,0 +1,2 @@
+// main.swift
+import Foundation

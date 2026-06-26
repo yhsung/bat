@@ -1,0 +1,2 @@
+// BatHelperProtocol.swift
+import Foundation
