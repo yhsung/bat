@@ -31,12 +31,13 @@ final class SMCHelper: NSObject, NSXPCListenerDelegate, BatHelperProtocol {
 
     func setChargeLimit(_ percent: UInt8,
                         withReply reply: @escaping (NSError?) -> Void) {
+        let clamped = max(20, min(100, percent))
         guard conn != IO_OBJECT_NULL else {
             reply(HelperError.smcOpenFailed.toNSError()); return
         }
-        let r = smc_write_uint8(conn, SMC_KEY_CHARGE_LIMIT, percent)
+        let r = smc_write_uint8(conn, SMC_KEY_CHARGE_LIMIT, clamped)
         if r == kIOReturnSuccess {
-            NSLog("bat-helper: charge limit set to %d%%", percent)
+            NSLog("bat-helper: charge limit set to %d%%", clamped)
             reply(nil)
         } else {
             NSLog("bat-helper: smc_write BCLM failed: %d", r)

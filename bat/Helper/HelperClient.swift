@@ -66,7 +66,9 @@ final class HelperClient: ObservableObject {
         proxy?.getHelperVersion { [weak self] installed in
             guard let self = self else { return }
             if installed < HelperClient.bundledHelperVersion {
-                self.installHelper()
+                DispatchQueue.main.async {
+                    self.installHelper()
+                }
             }
         }
     }

@@ -42,7 +42,7 @@ targets:
         SWIFT_OBJC_BRIDGING_HEADER: BatHelper/BatHelper-Bridging-Header.h
         INFOPLIST_FILE: BatHelper/Info.plist
         HEADER_SEARCH_PATHS: "$(PROJECT_DIR)/BatHelper"
-        OTHER_LDFLAGS: "-sectcreate __TEXT __launchd_data $(PROJECT_DIR)/BatHelper/com.bat.helper.plist"
+        OTHER_LDFLAGS: "-sectcreate __TEXT __launchd_plist $(PROJECT_DIR)/BatHelper/com.bat.helper.plist"
     dependencies:
       - sdk: IOKit.framework
 

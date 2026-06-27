@@ -6,6 +6,7 @@ struct batApp: App {
     @StateObject private var monitor  = BatteryMonitor()
     @StateObject private var client   = HelperClient()
     @StateObject private var settings = AppSettings()
+    @State private var hasStarted = false
 
     var body: some Scene {
         MenuBarExtra {
@@ -13,7 +14,12 @@ struct batApp: App {
                 .environmentObject(monitor)
                 .environmentObject(client)
                 .environmentObject(settings)
-                .onAppear { onFirstAppear() }
+                .onAppear {
+                    if !hasStarted {
+                        hasStarted = true
+                        onFirstAppear()
+                    }
+                }
         } label: {
             BatteryMenuBarLabel(state: monitor.state)
         }

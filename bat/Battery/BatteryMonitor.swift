@@ -7,6 +7,7 @@ final class BatteryMonitor: ObservableObject {
     private var timer: Timer?
 
     func start() {
+        guard timer == nil else { return }
         poll()
         timer = Timer.scheduledTimer(withTimeInterval: 5.0, repeats: true) { [weak self] _ in
             self?.poll()
