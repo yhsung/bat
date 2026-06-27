@@ -22,6 +22,9 @@ struct batApp: App {
                 }
         } label: {
             BatteryMenuBarLabel(state: monitor.state)
+                .task {
+                    monitor.start()
+                }
         }
         .menuBarExtraStyle(.window)
     }
