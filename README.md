@@ -16,15 +16,21 @@ Set a maximum charge level (e.g. 80%) to reduce battery wear, or enable discharg
 
 - macOS 13.0 (Ventura) or later
 - Apple Silicon (M1/M2/M3/M4)
-- Apple Developer account (for code signing)
+- Apple ID (free Personal Team is sufficient for personal use)
 - [xcodegen](https://github.com/yonaskolb/XcodeGen) (`brew install xcodegen`)
 
 ## Building
 
 **1. Fill in your Team ID**
 
-Replace `TEAM_ID` in both plist files with your 10-character Apple Developer team identifier (find it at [developer.apple.com](https://developer.apple.com) → Membership):
+Replace `TEAM_ID` in both plist files with your 10-character team identifier. To find it: open Xcode → Settings → Accounts → select your Apple ID → your Personal Team row shows it, or run:
 
+```bash
+security find-identity -v -p codesigning | grep "Apple Development"
+# Output: "Apple Development: Your Name (XXXXXXXXXX)" — the X's are your Team ID
+```
+
+Then edit:
 ```
 bat/Resources/Info.plist
 BatHelper/Info.plist
