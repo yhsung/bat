@@ -21,6 +21,15 @@ struct batApp: App {
     }
 
     private func onFirstAppear() {
-        // Task 9 will wire up helper connection and battery monitoring here
+        monitor.start()
+        client.connect()
+        client.checkAndUpdateIfNeeded()
+        // Re-apply stored charge settings (SMC resets on reboot)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+            client.setChargeLimit(UInt8(settings.chargeLimit))
+            if settings.dischargeMode {
+                client.setDischargeMode(true)
+            }
+        }
     }
 }
