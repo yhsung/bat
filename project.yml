@@ -65,3 +65,22 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
     dependencies:
       - target: bat
+
+schemes:
+  bat:
+    build:
+      targets:
+        bat: all
+        BatHelper: all
+  BatTests:
+    build:
+      targets:
+        BatTests: [test]
+    test:
+      targets: [BatTests]
+  BatIntegrationTests:
+    build:
+      targets:
+        BatIntegrationTests: [test]
+    test:
+      targets: [BatIntegrationTests]
